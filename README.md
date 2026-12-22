@@ -35,3 +35,8 @@ Add `skills/<name>/SKILL.md`. The index updates itself. See [AGENTS.md](AGENTS.m
 
 The skills summarize public Instagram posts, and each file links to its source. The search model is
 `bge-small-en-v1.5` by BAAI (MIT, see [model/](model/README.md)).
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). It covers this repository's own code and text. The original posts belong to their
+creators, and the tools the skills mention have their own licences.
