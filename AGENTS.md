@@ -76,4 +76,7 @@ choose from those. Do not install Python without asking the user.
 3. Run any search with a timeout of several minutes. It indexes the new skill first, which takes up to two
    minutes per skill. If it is cut off, run it again.
 4. Add a task in everyday words to `TASKS` in `test_search.py`, then run `python test_search.py`.
-5. Commit the changed `index.json` with the skill, so nobody else has to wait for the indexing.
+5. If the skill covers a topic that the description in the root `SKILL.md` does not mention, add the topic
+   there in the words a user would use (1,024 characters at most). Agents that have the library installed
+   see only that description, so a missing topic means the library is not opened.
+6. Commit the changed `index.json` with the skill, so nobody else has to wait for the indexing.

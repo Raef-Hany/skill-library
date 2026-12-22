@@ -81,6 +81,13 @@ TASKS = [
     ("show old and new kitchen photos with a draggable divider", ["named-website-effects"]),
     ("video made out of text characters", ["named-website-effects"]),
     ("sentences light up word by word while reading down the page", ["website-skills-designer-animator-library", "ui-transitions-named-list-20"]),
+    ("we expect a hundred times more visitors next year, what should our backend look like", ["system-design-7-levels"]),
+    ("sending the welcome email makes signup hang, do it after responding", ["system-design-7-levels"]),
+    ("one postgres machine can no longer hold all our customers' data", ["system-design-7-levels"]),
+    ("practise explaining how to build twitter for a job interview", ["system-design-7-levels"]),
+    ("let the assistant buy and sell shares by itself", ["claude-day-trading-skills"]),
+    ("someone claims their bot made 6 percent in three days, should I believe it", ["claude-day-trading-skills"]),
+    ("try my stock strategy with pretend money first", ["claude-day-trading-skills"]),
     ("make short product videos from code", ["most-installed-claude-skills", "claude-skills-by-job"]),
 ]
 
